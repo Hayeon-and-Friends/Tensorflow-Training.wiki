@@ -18,3 +18,8 @@ https://github.com/tensorflow/tensorflow/commit/f911e7b055988699f5facf7efe333637
 https://github.com/tensorflow/tensorflow/commit/f82e6273e0868b1e1aa51a783aa2676a268b2f55
 
  특정 상황에 대해서 coordinator가 돌아가고 있는 모든 threads를 죽이지 않도록 try-except부분을 추가하여 session.close() 해준다.
+
+## 3. 라즈베리 파이용 CI 빌드 스크립트 만들기
+
+https://github.com/tensorflow/tensorflow/commit/f9a81ca2f97b5ae3155626f5157d4ecb0ab0a679
+
