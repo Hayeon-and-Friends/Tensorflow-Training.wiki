@@ -13,4 +13,8 @@ https://github.com/tensorflow/tensorflow/commit/f911e7b055988699f5facf7efe333637
 
  이것은 때때로 이미지 입력과 시간 지정 명령이 필요한 RNN 모두에 유용합니다.
 
- ## 2. 
+ ## 2. try-except 추가
+
+https://github.com/tensorflow/tensorflow/commit/f82e6273e0868b1e1aa51a783aa2676a268b2f55
+
+ 특정 상황에 대해서 coordinator가 돌아가고 있는 모든 threads를 죽이지 않도록 try-except부분을 추가하여 session.close() 해준다.
