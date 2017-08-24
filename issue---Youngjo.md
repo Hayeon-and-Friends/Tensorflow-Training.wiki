@@ -104,9 +104,12 @@
 
 
 
-    질문자가 원하는 방식과 비슷한 코드를 발견했다. 
+    질문자가 원하는 방식과 비슷한 코드를 발견했다. (출처 : http://solarisailab.com/archives/710 )
 
    ![code1](https://user-images.githubusercontent.com/24525655/29651388-7a746bf8-88db-11e7-9359-62fc9cd1cefc.PNG)
 
-    
+    많은 다른 코드를 찾아보았지만 범위의 이름에 '/'를 쓰는 코드를 찾지 못했다. (일반적이지 않은 것 같다.)
 
+    그래서 Tensorflow에서 documentation에 추가하지 않은 것 같다.
+    
+    원하는 방식으로 하고싶다면 위의 코드 방식으로 해야한다고 얘기해줘야하나 ? 
