@@ -20,3 +20,15 @@
     TensorFlow Document를 보면 SparseTensor가 지원된다고 적혀있어서 사실 질문의 의미를 정확하게 이해하지는 못했습니다.
 ![test](https://user-images.githubusercontent.com/22078438/29652884-83dc6310-88e2-11e7-98d4-ea5406468c6d.PNG)
 간단하다고 말을 했었는데, 간단하지만은 않은 것 같습니다.
+
+
+# comments
+
+    해당 링크에 들어가면 SparseTensor 를 지원한다고 나와있다. 
+
+    issue 작성자가 나와있는대로 코드를 작성한 것이 맞는지, 또 질문의 의도가 정확하게 무엇인지 물어보는
+
+    comments를 남겼다.
+
+   ![answer](https://user-images.githubusercontent.com/24525655/29654771-877fdba8-88e9-11e7-82e5-251da7e1e802.PNG)
+   
