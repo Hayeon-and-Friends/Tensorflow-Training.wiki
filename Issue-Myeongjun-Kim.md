@@ -1,0 +1,20 @@
+# Make activation function support sparse tensors#5920
+
+![issue](https://user-images.githubusercontent.com/22078438/29652540-d9b4d2e2-88e0-11e7-8ef4-8857efbcf9b2.PNG)
+
+문제의 의미
+
+    Input features는 정규화가 필요한데, 어떤 normalization function이 내가 하고자 하는 model에 가장 최적화 된 것인지 알 수 없다.
+    그래서 activation function을 input에 맞춰서 적용시킨다. 현재는 sparse tensor가 지원되지 않는다. 이 변화는 쉽게 할 수 있을 것이다.
+
+# Sparse Tensor
+
+![sparse](https://user-images.githubusercontent.com/22078438/29652757-e27e2c9c-88e1-11e7-9d14-3b60f0eded32.png)
+
+    SparseTensor를 사용하게 되면 아래에 보이는 '0'이 들어간 matrix를 쓰지 않아도 표현할 수 있음.
+
+# 명준이 이해한 것
+
+![result](https://user-images.githubusercontent.com/22078438/29652803-1e0847ca-88e2-11e7-8c79-e86c4c1654f2.PNG)
+
+    TensorFlow Document를 보면 SparseTensor가 지원된다고 적혀있어서 사실 질문의 의미를 정확하게 이해하지는 못했습니다.
