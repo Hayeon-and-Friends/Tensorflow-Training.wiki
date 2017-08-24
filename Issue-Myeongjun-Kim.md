@@ -18,3 +18,5 @@
 ![result](https://user-images.githubusercontent.com/22078438/29652803-1e0847ca-88e2-11e7-8c79-e86c4c1654f2.PNG)
 
     TensorFlow Document를 보면 SparseTensor가 지원된다고 적혀있어서 사실 질문의 의미를 정확하게 이해하지는 못했습니다.
+![test](https://user-images.githubusercontent.com/22078438/29652884-83dc6310-88e2-11e7-98d4-ea5406468c6d.PNG)
+간단하다고 말을 했었는데, 간단하지만은 않은 것 같습니다.
