@@ -17,6 +17,8 @@
 
     https://tensorflowkorea.gitbooks.io/tensorflow-kr/content/g3doc/how_tos/graph_viz/
 
+   ![graph2](https://user-images.githubusercontent.com/24525655/29651286-ff624336-88da-11e7-8d69-7e53c8929f90.PNG)
+
     tensorflow 그래프는 수천개에 이르는 많은 노드를 가질 수 있다.
 
     한 눈에 쉽게 보거나 보통의 그래프 도구를 이용해 그리기에는 너무 많은 수이다. 
