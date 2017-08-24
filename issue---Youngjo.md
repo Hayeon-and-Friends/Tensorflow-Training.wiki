@@ -98,12 +98,15 @@
 	Y = ...
     으로 하고싶다는 것 같다. 
 
-    질문자가 원하는 방식과 비슷한 코드를 발견했다. 
-
-   ![code1](https://user-images.githubusercontent.com/24525655/29651388-7a746bf8-88db-11e7-9359-62fc9cd1cefc.PNG)
-
     이 방식이 원래 되는건지 알아보자
 
     안되면 다른 방식으로 해야한다고 말해주자. 
 
+
+
+    질문자가 원하는 방식과 비슷한 코드를 발견했다. 
+
+   ![code1](https://user-images.githubusercontent.com/24525655/29651388-7a746bf8-88db-11e7-9359-62fc9cd1cefc.PNG)
+
+    
 
