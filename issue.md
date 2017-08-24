@@ -4,7 +4,7 @@
 
     https://github.com/tensorflow/tensorflow/issues/1374
 
-    file:///C:/Users/%EC%B0%A8%EC%98%81%EC%A1%B0/Desktop/%EB%84%A4%ED%94%84%ED%94%8C%EC%A0%9D/issue1374.PNG
+   ![issue1374](https://user-images.githubusercontent.com/24525655/29650784-07b02a92-88d8-11e7-9b12-546a057b7089.PNG)
 
     tf.name_scope에 대한 문서는 범위의 이름이 '/'로 끝나는 경우 어떤 일이 발생하는지에 대한 설명이 부족하다. 
 
@@ -17,8 +17,6 @@
 
     https://tensorflowkorea.gitbooks.io/tensorflow-kr/content/g3doc/how_tos/graph_viz/
 
-    (그래프 사진)
-
     tensorflow 그래프는 수천개에 이르는 많은 노드를 가질 수 있다.
 
     한 눈에 쉽게 보거나 보통의 그래프 도구를 이용해 그리기에는 너무 많은 수이다. 
@@ -27,14 +25,15 @@
 
     즉, 처음에는 계층의 최상단에 있는 이름들만 보여진다. 
 
-    (코드 사진 1)
-
+   ![name_scope1](https://user-images.githubusercontent.com/24525655/29650809-2be59460-88d8-11e7-97a1-e0d39a12de74.PNG)
 
     시각화를 거친 뒤에 이 세가지 연산자들은 세부 내용은 그대로 유지된 채, 라벨이 붙은 노드가 된다.
 
     (노드 펼치기 - 오른쪽 상단의 주황색 + 표시 클릭 / 서브노드 보기 - 노드 더블클릭 )
 
     (사진 2)
+
+   ![name_scope2](https://user-images.githubusercontent.com/24525655/29651105-d7050bea-88d9-11e7-872e-1d91c43d243d.PNG)
 
    
 ## 3. tf.name_scope 필요성
@@ -59,18 +58,46 @@
       : 텐서플로우를 이용한 계산과정을 쉽게 이해하고, 디버깅하고, 최적화하는 시각화 툴이다. 
 
 
-## 5. 질문의 의미
-    
-    이전 범위를 다시 입력하기를 원한다는 것이 무슨 뜻인지 잘 모르겠다. 
 
-    사용 예시를 더 봐야 알 것 같다. 
-
-
-
-## 6. 사용 예시
+## 5. 사용 예시
 
 
     http://solarisailab.com/archives/710
 
+    (구글이 기본 제공하는 데이터를 바탕으로 작성한 Tensorboard)
+
+   ![tensorboard](https://user-images.githubusercontent.com/24525655/29651194-6587081e-88da-11e7-9332-7b622fb03c37.PNG)
+
+
+   ![tensorboard1](https://user-images.githubusercontent.com/24525655/29651232-af89aee4-88da-11e7-88a5-4a6a7d91b482.PNG)
+
+
+   ![tensorboard2](https://user-images.githubusercontent.com/24525655/29651201-719a6c0e-88da-11e7-9e02-2df4acaa05c1.PNG)
+
     
+  
+
+## 6. 질문의 의미
     
+    이전 범위를 다시 입력하기를 원한다는 것이 무슨 뜻인지 잘 모르겠으나 
+ 
+    위의 사용예시에서 
+
+    본래는 
+   
+    with tf.name_scope("cost") as scope:
+ 	cost = ....
+	cost_summ = ...
+    
+    이었지만 
+
+    with tf.name_scope("cost/layer1") as scope:
+	X = ...
+	Y = ...
+    으로 하고싶다는 것 같다. 
+
+    이 방식이 원래 되는건지 알아보자
+
+    안되면 다른 방식으로 해야한다고 말해주자. 
+
+
